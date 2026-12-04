@@ -1,4 +1,4 @@
-{% set version = "2.3.1" %}
+{% set version = "2.3.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/piecewiseSEM_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/piecewiseSEM/piecewiseSEM_{{ version }}.tar.gz
-  sha256: 06e711e5d33931a777fe5e4d2744fae98c895ec7d40f0db852875528bf2aca03
+  sha256: 0a50c1723d526b43984b26219c1808060a9698c76ae1f6bda99f4f1951bfe5e9
 
 build:
   number: 0
