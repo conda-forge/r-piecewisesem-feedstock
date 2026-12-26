@@ -3,7 +3,7 @@
 
 package:
   name: r-piecewisesem
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0a50c1723d526b43984b26219c1808060a9698c76ae1f6bda99f4f1951bfe5e9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
